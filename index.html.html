@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="سياسة الخصوصية والدعم الفني لتطبيق NOTES | NOTES Privacy Policy and Support">
+    <meta name="theme-color" content="#FACC15">
+    <title>NOTES - سياسة الخصوصية والدعم | Privacy Policy & Support</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #FACC15;
+            --primary-dark: #EAB308;
+            --primary-light: #FEF9C3;
+            --bg-main: #FAFAFA;
+            --bg-card: #FFFFFF;
+            --text-main: #18181B;
+            --text-muted: #52525B;
+            --border-color: #E4E4E7;
+            --shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+            --radius: 20px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Cairo', 'Inter', sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-main);
+            line-height: 1.75;
+            transition: all 0.25s ease;
+        }
+
+        html[lang="en"] body {
+            font-family: 'Inter', 'Cairo', sans-serif;
+        }
+
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 24px 20px 60px;
+        }
+
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: var(--bg-card);
+            padding: 18px 24px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border-color);
+            margin-bottom: 28px;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .app-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #FACC15 0%, #F59E0B 100%);
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(250, 204, 21, 0.35);
+            color: #18181B;
+        }
+
+        .brand-text h1 {
+            font-size: 1.35rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            line-height: 1.2;
+        }
+
+        .brand-text span {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            font-weight: 600;
+        }
+
+        .lang-btn {
+            background-color: var(--bg-main);
+            border: 1px solid var(--border-color);
+            color: var(--text-main);
+            padding: 8px 16px;
+            border-radius: 12px;
+            font-family: inherit;
+            font-weight: 700;
+            font-size: 0.9rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.2s ease;
+        }
+
+        .lang-btn:hover {
+            background-color: var(--primary-light);
+            border-color: var(--primary-dark);
+        }
+
+        /* Hero Banner */
+        .hero {
+            background: linear-gradient(135deg, #FEFCE8 0%, #FEF08A 100%);
+            border: 1px solid #FDE047;
+            border-radius: var(--radius);
+            padding: 32px 28px;
+            margin-bottom: 28px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #18181B;
+            color: #FACC15;
+            font-size: 0.8rem;
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: 999px;
+            margin-bottom: 12px;
+        }
+
+        .hero h2 {
+            font-size: 1.75rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+            color: #18181B;
+        }
+
+        .hero p {
+            color: #3F3F46;
+            font-size: 1rem;
+            max-width: 680px;
+        }
+
+        .last-updated {
+            margin-top: 14px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #52525B;
+        }
+
+        /* Cards */
+        .card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius);
+            padding: 28px;
+            margin-bottom: 20px;
+            box-shadow: var(--shadow);
+        }
+
+        .card h3 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--text-main);
+        }
+
+        .icon-dot {
+            width: 10px;
+            height: 10px;
+            background-color: var(--primary-dark);
+            border-radius: 50%;
+            display: inline-block;
+            flex-shrink: 0;
+        }
+
+        .card p {
+            color: var(--text-muted);
+            margin-bottom: 12px;
+        }
+
+        .card p:last-child {
+            margin-bottom: 0;
+        }
+
+        ul {
+            padding-inline-start: 22px;
+            color: var(--text-muted);
+            margin-top: 8px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        li strong {
+            color: var(--text-main);
+        }
+
+        /* Support Box */
+        .support-box {
+            background: #18181B;
+            color: #FFFFFF;
+            border-radius: var(--radius);
+            padding: 32px 28px;
+            margin-top: 32px;
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .support-box h3 {
+            font-size: 1.35rem;
+            color: var(--primary);
+            margin: 0;
+        }
+
+        .support-box p {
+            color: #D4D4D8;
+            margin: 0;
+        }
+
+        .contact-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            align-items: center;
+            margin-top: 4px;
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            color: #18181B;
+            text-decoration: none;
+            font-weight: 700;
+            padding: 12px 22px;
+            border-radius: 12px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: transform 0.15s ease, background-color 0.2s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-1px);
+        }
+
+        .email-pill {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: #FAFAFA;
+            padding: 11px 16px;
+            border-radius: 12px;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.95rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            cursor: pointer;
+        }
+
+        .email-pill:hover {
+            background: rgba(255, 255, 255, 0.16);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: var(--text-muted);
+            font-size: 0.88rem;
+        }
+
+        /* Language visibility control */
+        [data-lang="en"] {
+            display: none;
+        }
+
+        html[lang="en"] [data-lang="ar"] {
+            display: none;
+        }
+
+        html[lang="en"] [data-lang="en"] {
+            display: block;
+        }
+
+        html[lang="en"] span[data-lang="en"],
+        html[lang="en"] a[data-lang="en"] {
+            display: inline-flex;
+        }
+
+        html[lang="ar"] span[data-lang="ar"],
+        html[lang="ar"] a[data-lang="ar"] {
+            display: inline-flex;
+        }
+
+        @media (max-width: 600px) {
+            .hero h2 {
+                font-size: 1.45rem;
+            }
+            .card, .hero, .support-box {
+                padding: 22px 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Header -->
+    <header>
+        <div class="brand">
+            <div class="app-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/>
+                    <polyline points="14 2 14 8 20 8"/>
+                    <line x1="8" y1="13" x2="16" y2="13"/>
+                    <line x1="8" y1="17" x2="13" y2="17"/>
+                </svg>
+            </div>
+            <div class="brand-text">
+                <h1>NOTES</h1>
+                <span data-lang="ar">تطبيق تدوين الملاحظات الذكي</span>
+                <span data-lang="en">Smart Note-Taking Application</span>
+            </div>
+        </div>
+
+        <button type="button" class="lang-btn" onclick="toggleLanguage()" aria-label="Switch Language">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <line x1="2" y1="12" x2="22" y2="12"/>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+            </svg>
+            <span data-lang="ar">English</span>
+            <span data-lang="en">العربية</span>
+        </button>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="badge">NOTES • PRIVACY & SUPPORT</div>
+        <div data-lang="ar">
+            <h2>سياسة الخصوصية وشروط الاستخدام</h2>
+            <p>نحن في تطبيق <strong>NOTES</strong> نحترم خصوصيتك ونلتزم بحماية بياناتك الشخصية. توضح هذه الصفحة بكل شفافية كيفية تعامل التطبيق مع ملاحظاتك وملفاتك وأذونات الجهاز.</p>
+            <div class="last-updated">آخر تحديث: نوفمبر 2026</div>
+        </div>
+        <div data-lang="en">
+            <h2>Privacy Policy & Terms of Use</h2>
+            <p>At <strong>NOTES</strong>, we respect your privacy and are committed to protecting your personal data. This page transparently explains how the app handles your notes, files, and device permissions.</p>
+            <div class="last-updated">Last Updated: November 2026</div>
+        </div>
+    </section>
+
+    <!-- Section 1: Data Collection -->
+    <section class="card">
+        <div data-lang="ar">
+            <h3><span class="icon-dot"></span> 1. تخزين البيانات والملاحظات</h3>
+            <p>تم تصميم تطبيق <strong>NOTES</strong> مع مراعاة خصوصية المستخدم:</p>
+            <ul>
+                <li><strong>التخزين المحلي:</strong> يتم حفظ ملاحظاتك ومجلداتك وملفاتك المرفقة محلياً على جهازك بشكل افتراضي. لا يتيح التطبيق للمطور الاطلاع على محتوى بياناتك المحلية.</li>
+                <li><strong>النسخ الاحتياطي السحابي (اختياري):</strong> عند تسجيل الدخول باستخدام حساب Google وتفعيل المزامنة، تتم مزامنة بيانات التطبيق مع مساحة <strong>Google Drive</strong> المرتبطة بالحساب الذي اخترته. تُستخدم <strong>Firebase Authentication</strong> للمصادقة على الحساب، ولا تُعدّ مكاناً لتخزين ملفات النسخ الاحتياطي في آلية التطبيق الحالية.</li>
+                <li><strong>عدم بيع البيانات:</strong> نحن لا نبيع أو نؤجر أو نشارك بياناتك الشخصية أو محتوى ملاحظاتك مع أي أطراف خارجية أو شبكات إعلانية.</li>
+                <li><strong>أنواع المحتوى:</strong> قد يتعامل التطبيق مع الملاحظات والمجلدات والصور وملفات PDF ومقاطع الفيديو والملفات أو المرفقات التي تختار استيرادها، وفق الميزات المتاحة.</li>
+            </ul>
+        </div>
+        <div data-lang="en">
+            <h3><span class="icon-dot"></span> 1. Data & Notes Storage</h3>
+            <p><strong>NOTES</strong> is designed with user privacy in mind:</p>
+            <ul>
+                <li><strong>Local Storage:</strong> All your notes, folders, and attached images are stored locally on your device by default. The app stores your notes, folders, and attachments locally by default. The developer does not access the content of your local data through the app.</li>
+                <li><strong>Cloud Backup (Optional):</strong> If you choose to sign in with your Google account and enable backup, your app data is synchronized with the <strong>Google Drive</strong> space associated with the Google account you selected. <strong>Firebase Authentication</strong> is used for account authentication and is not the backup storage location in the app's current sync design.</li>
+                <li><strong>No Data Selling:</strong> We never sell, rent, or share your personal information or note contents with third parties or advertising networks.</li>
+                <li><strong>Content Types:</strong> The app may handle notes, folders, images, PDFs, videos, and files or attachments you choose to import, depending on the available features.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Section 2: Permissions -->
+    <section class="card">
+        <div data-lang="ar">
+            <h3><span class="icon-dot"></span> 2. أذونات الجهاز المستخدمة</h3>
+            <p>يطلب التطبيق الأذونات التالية فقط عند استخدامك للميزة المرتبطة بها:</p>
+            <ul>
+                <li><strong>الوصول إلى الصور والوسائط (Storage / Media):</strong> لإدراج الصور داخل الملاحظات أو تعديلها وحفظها.</li>
+                <li><strong>البصمة وقفل الجهاز (Biometric Authentication):</strong> يُستخدم حصرياً لقفل وفتح المجلدات الخاصة بك محلياً على جهازك دون إرسال أي بيانات حيوية خارج الهاتف.</li>
+                <li><strong>الاتصال بالإنترنت (Internet):</strong> يُستخدم فقط عند رغبتك في تسجيل الدخول ومزامنة النسخ الاحتياطي السحابي.</li>
+            </ul>
+        </div>
+        <div data-lang="en">
+            <h3><span class="icon-dot"></span> 2. Device Permissions</h3>
+            <p>The app requests the following permissions solely to provide core functionality:</p>
+            <ul>
+                <li><strong>Photos & Media Access:</strong> Used only when you attach, edit, or export images within your notes.</li>
+                <li><strong>Biometric Authentication:</strong> Used locally via Android system APIs to lock and unlock your protected folders. Biometric data never leaves your device.</li>
+                <li><strong>Internet Access:</strong> Required only when you initiate Google Sign-In and cloud backup/restore operations.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Section 3: Data Deletion -->
+    <section class="card">
+        <div data-lang="ar">
+            <h3><span class="icon-dot"></span> 3. التحكم في البيانات وحذفها</h3>
+            <p>لديك السيطرة الكاملة على بياناتك في أي وقت:</p>
+            <ul>
+                <li>يمكنك حذف الملاحظات والمجلدات والملفات من داخل التطبيق باستخدام خيارات الحذف المتاحة. وقد تختلف نتيجة الحذف المحلي عن حذف النسخة السحابية بحسب حالة المزامنة.</li>
+                <li>يمكنك إدارة ملفات التطبيق الموجودة في Google Drive وحذفها من حسابك. كما يمكنك إلغاء صلاحية وصول التطبيق من إعدادات حساب Google؛ ويؤدي إلغاء الصلاحية إلى منع الوصول اللاحق، لكنه لا يحذف بالضرورة الملفات الموجودة مسبقاً.</li>
+                <li>قد يؤدي إلغاء تثبيت التطبيق إلى إزالة بياناته المحلية من الجهاز، وفق إعدادات Android وطريقة حفظ الملفات. لا يؤدي إلغاء التثبيت وحده إلى حذف البيانات الموجودة في Google Drive.</li>
+            </ul>
+        </div>
+        <div data-lang="en">
+            <h3><span class="icon-dot"></span> 3. Data Control & Deletion</h3>
+            <p>You retain full ownership and control over your data at all times:</p>
+            <ul>
+                <li>You can delete notes, folders, and files using the deletion options available in the app. Local deletion and cloud deletion may have different effects depending on sync status.</li>
+                <li>You can manage and delete app files stored in Google Drive. You can also revoke the app's access in your Google Account settings. Revoking access prevents future access but does not necessarily delete files already stored.</li>
+                <li>Uninstalling may remove the app's local data depending on Android and the storage location. Uninstalling alone does not delete data stored in Google Drive.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Section 4: Third Party Services -->
+    <section class="card">
+        <div data-lang="ar">
+            <h3><span class="icon-dot"></span> 4. خدمات الطرف الثالث</h3>
+            <p>يستخدم التطبيق خدمات Google للمصادقة والمزامنة السحابية الاختيارية. تخضع معالجة البيانات لدى هذه الخدمات لسياسات Google ذات الصلة:</p>
+            <ul>
+                <li>Google Play Services and Firebase Authentication for sign-in.</li>
+                <li>Google Drive API للمزامنة السحابية التي يفعّلها المستخدم.</li>
+            </ul>
+        </div>
+        <div data-lang="en">
+            <h3><span class="icon-dot"></span> 4. Third-Party Services</h3>
+            <p>The app uses Google services for authentication and optional cloud synchronization. Data handled by these services is subject to the relevant Google policies:</p>
+            <ul>
+                <li>Google Play Services and Firebase Authentication for sign-in.</li>
+                <li>Google Drive API for cloud synchronization initiated by the user.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Support & Contact -->
+    <section class="support-box" id="support">
+        <div data-lang="ar">
+            <h3>الدعم الفني والتواصل مع المطور</h3>
+            <p>إذا كانت لديك أسئلة حول سياسة الخصوصية أو طلب متعلق ببياناتك أو واجهت مشكلة تقنية في تطبيق <strong>NOTES</strong>، يمكنك التواصل معنا عبر البريد أدناه. يرجى عدم إرسال كلمات المرور أو بيانات تسجيل الدخول.</p>
+        </div>
+        <div data-lang="en">
+            <h3>App Support & Developer Contact</h3>
+            <p>For privacy questions, data-related requests, or technical support for <strong>NOTES</strong>, contact us using the email below. Please do not send passwords or sign-in credentials.</p>
+        </div>
+
+        <div class="contact-actions">
+            <a href="mailto:asaad.mp3@gmail.com?subject=NOTES%20Support" class="btn-primary">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                    <polyline points="22,6 12,13 2,6"/>
+                </svg>
+                <span data-lang="ar">إرسال رسالة دعم فني</span>
+                <span data-lang="en">Send Support Email</span>
+            </a>
+
+            <button type="button" class="email-pill" onclick="copyEmail()" title="Click to copy" aria-label="Copy support email">
+                <span id="email-text">asaad.mp3@gmail.com</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+            </button>
+        </div>
+    </section>
+
+    <footer>
+        <p data-lang="ar">© 2026 تطبيق NOTES. جميع الحقوق محفوظة.</p>
+        <p data-lang="en">© 2026 NOTES App. All rights reserved.</p>
+    </footer>
+</div>
+
+<script>
+    function toggleLanguage() {
+        const html = document.documentElement;
+        const currentLang = html.getAttribute('lang');
+        if (currentLang === 'ar') {
+            html.setAttribute('lang', 'en');
+            html.setAttribute('dir', 'ltr');
+        } else {
+            html.setAttribute('lang', 'ar');
+            html.setAttribute('dir', 'rtl');
+        }
+    }
+
+    async function copyEmail() {
+        const email = document.getElementById('email-text').innerText.trim();
+        const isAr = document.documentElement.getAttribute('lang') === 'ar';
+
+        try {
+            if (navigator.clipboard && window.isSecureContext) {
+                await navigator.clipboard.writeText(email);
+            } else {
+                const field = document.createElement('textarea');
+                field.value = email;
+                field.setAttribute('readonly', '');
+                field.style.position = 'fixed';
+                field.style.opacity = '0';
+                document.body.appendChild(field);
+                field.select();
+                const copied = document.execCommand('copy');
+                field.remove();
+                if (!copied) throw new Error('Clipboard copy failed');
+            }
+            alert(isAr ? 'تم نسخ البريد الإلكتروني: ' + email : 'Email copied: ' + email);
+        } catch (error) {
+            alert(isAr
+                ? 'تعذر نسخ البريد تلقائياً. يمكنك تحديد البريد ونسخه يدوياً: ' + email
+                : 'Could not copy automatically. Please copy this email manually: ' + email);
+        }
+    }
+</script>
+
+</body>
+</html>
